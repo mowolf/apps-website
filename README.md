@@ -30,8 +30,9 @@ copy — rendered the way iOS draws a Home Screen.
 | Bodyweight+ | `/bodyweight-plus/` | `/bodyweight-plus/privacy/` | `~/repos/muskelmuskel` |
 | JasperSleep | `/jaspersleep/` | `/jaspersleep/privacy/` | `~/repos/babyphone` |
 | Releases | `/releases/` | `/releases/privacy/` | `~/repos/releases-app` |
+| UV Index | `/uv-index/` | `/uv-index/privacy/` | `~/repos/uv` |
 
-All seven are marked **in development**. Drop the `<span class="badge">` line from
+All except Time Delta and GeoDrone are marked **in development**. Drop the `<span class="badge">` line from
 an app's page when it ships.
 
 ## Adding an app
