@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UV Index — Redeem Code</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="../../icons/uv-index.png">
+<link rel="apple-touch-icon" href="../../icons/uv-index.png">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../">&larr; UV Index</a>
+<header>
+<h1>Redeem Code</h1>
+<p class="tagline">UV Index</p>
+</header>
+<main>
+<!-- With UV Index installed, iOS opens this link in the app (universal link, see
+     /.well-known/apple-app-site-association). Otherwise: redeem in the App Store. -->
+<p class="lede">Opening the App Store to redeem your code&hellip;</p>
+<p><a id="redeem" href="https://apps.apple.com/redeem?ctx=offercodes&amp;id=6829405878">Redeem in the App Store</a></p>
+</main>
+</div>
+<script>
+  const code = new URLSearchParams(location.search).get("code");
+  const url = "https://apps.apple.com/redeem?ctx=offercodes&id=6829405878" + (code ? "&code=" + encodeURIComponent(code) : "");
+  document.getElementById("redeem").href = url;
+  location.replace(url);
+</script>
+</body>
+</html>

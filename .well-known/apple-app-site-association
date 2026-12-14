@@ -1,0 +1,10 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["A6XJ4R7PFK.com.moritzwolf.uvindex"],
+        "components": [{ "/": "/uv-index/redeem/*", "comment": "Offer code links, e.g. ?code=FRIENDS" }]
+      }
+    ]
+  }
+}
