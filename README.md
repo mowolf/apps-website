@@ -31,6 +31,7 @@ copy — rendered the way iOS draws a Home Screen.
 | JasperSleep | `/jaspersleep/` | `/jaspersleep/privacy/` | `~/repos/babyphone` |
 | Releases | `/releases/` | `/releases/privacy/` | `~/repos/releases-app` |
 | UV Index | `/uv-index/` | `/uv-index/privacy/` | `~/repos/uv` |
+| Pano 360 | `/pano360/` | `/pano360/privacy/` | `~/repos/360-image` |
 
 All except Time Delta and GeoDrone are marked **in development**. Drop the `<span class="badge">` line from
 an app's page when it ships.
